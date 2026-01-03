@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Backups directory
+backups/
+
+# n8n data (if mounted locally)
+.n8n/
+n8n-data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
